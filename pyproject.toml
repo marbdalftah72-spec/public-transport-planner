@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "public-transport-planner"
+version = "1.0.0"
+description = "Journey planning, schedules, fares, alerts and analytics for a public transport network (stdlib only)"
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+transport-planner = "transport_planner.cli:main"
+
+[tool.setuptools]
+packages = ["transport_planner"]
