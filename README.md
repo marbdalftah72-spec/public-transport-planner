@@ -16,7 +16,7 @@ every command works out of the box with no data files.
 ## Quick start
 
 ```bash
-cd project60-public-transport-planner
+cd public-transport-planner
 
 python3 -m transport_planner demo
 python3 -m transport_planner plan CEN AIR --at 08:00
@@ -121,4 +121,4 @@ MIT License.
 
 ![Public Transport Planner repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=public-transport-planner&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
